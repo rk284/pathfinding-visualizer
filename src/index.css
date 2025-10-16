@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* small custom tweak so the grid area stands out */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
